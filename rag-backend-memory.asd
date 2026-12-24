@@ -11,7 +11,7 @@
   :in-order-to ((test-op (test-op "rag-backend-memory/tests"))))
 
 (defsystem "rag-backend-memory/tests"
-  :depends-on ("rag-backend-memory" "rove")
+  :depends-on ("rag-backend-memory" (:version "rove" "0.15.1") (:version "rove-fixtures" "0.1.2"))
   :pathname "tests"
   :serial t
   :components ((:file "package")
